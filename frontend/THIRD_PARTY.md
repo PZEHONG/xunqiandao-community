@@ -21,3 +21,7 @@ Berry Free 官方仓库：https://github.com/codedthemes/berry-free-react-admin-
 ## 本地安全修补（2026-10-18）
 
 保留上述Berry上游固定commit与许可证；本地锁定Router7.18.4、Vite7.3.7、Vitest4.1.12修复审计告警。上游原始版本信息仅为来源记录，实际安装以package.json/package-lock.json为准。npm10 ci及新版完整回归独立验证；没有复制Berry Pro代码。
+
+## 实习盖章
+
+使用 [PDF.js](https://github.com/mozilla/pdf.js)（Apache-2.0）在浏览器内预览 PDF，使用 [pdf-lib](https://github.com/Hopding/pdf-lib)（MIT）写入印章。构建产物在 `pdf-assets/` 内保留许可证和 PDF.js 随附资源的许可证。

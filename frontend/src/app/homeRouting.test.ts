@@ -7,3 +7,7 @@ it('preserves daily sign deep links', () => {
   expect(normalizeLegacyHash('#/sign?mode=daily')).toEqual({ path: '/sign' });
   expect(normalizeLegacyHash('#auto-panel')).toEqual({ path: '/sign', signMode: 'daily' });
 });
+
+it('preserves the public internship stamp deep link', () => {
+  expect(normalizeLegacyHash('#/internship-stamp')).toEqual({ path: '/internship-stamp' });
+});

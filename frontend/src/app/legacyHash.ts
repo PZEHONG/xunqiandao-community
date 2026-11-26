@@ -1,5 +1,5 @@
 const legacy: Record<string, string> = { '#records-panel': '/records', '#sign-panel': '/sign', '#week-panel': '/reports/week', '#month-panel': '/reports/month', '#account-panel': '/account' };
-const paths = ['/', '/records', '/sign', '/reports/week', '/reports/month', '/account'];
+const paths = ['/', '/records', '/sign', '/reports/week', '/reports/month', '/internship-stamp', '/account'];
 export function normalizeLegacyHash(hash: string): { path: string; signMode?: 'daily' } {
   if (['', '#', '#/'].includes(hash.split('?')[0])) return { path: '/' };
   hash = hash.replace(/^#\/(?=[a-z]+-panel$)/, '#');

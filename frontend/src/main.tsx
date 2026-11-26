@@ -4,7 +4,6 @@ import { CssBaseline, ThemeProvider, StyledEngineProvider } from '@mui/material'
 import { HashRouter } from 'react-router-dom';
 import { theme } from './theme';
 import { replaceLegacyHash } from './app/legacyHash';
-import { SessionProvider } from './session/SessionProvider';
 import { App } from './app/App';
 replaceLegacyHash();
-createRoot(document.getElementById('root')!).render(<StrictMode><StyledEngineProvider injectFirst><ThemeProvider theme={theme}><CssBaseline /><SessionProvider><HashRouter><App /></HashRouter></SessionProvider></ThemeProvider></StyledEngineProvider></StrictMode>);
+createRoot(document.getElementById('root')!).render(<StrictMode><StyledEngineProvider injectFirst><ThemeProvider theme={theme}><CssBaseline /><HashRouter><App /></HashRouter></ThemeProvider></StyledEngineProvider></StrictMode>);

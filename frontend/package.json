@@ -20,6 +20,8 @@
     "@emotion/styled": "11.14.1",
     "@mui/icons-material": "7.3.5",
     "@mui/material": "7.3.5",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "5.6.205",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "react-router-dom": "7.18.4"

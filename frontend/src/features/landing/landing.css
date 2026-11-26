@@ -7,3 +7,6 @@
 @media(max-width:360px){.lp-container{padding-inline:18px}.lp-nav-cta{font-size:10px;padding:7px 9px}.lp-brand{font-size:19px;gap:6px}.lp-brand img{width:27px;height:27px}.lp-hero h1{font-size:39px}.lp-hero-description{font-size:12px}.lp-preview-switcher button{font-size:9px;padding-inline:9px}.lp-product-body{padding:15px}.lp-product-heading h3{font-size:15px}.lp-hero-footnote{font-size:9px;gap:4px}.lp-feature{padding:22px}.lp-closing h2{font-size:21px}.lp-report-tabs{gap:12px}}
 @media(prefers-reduced-motion:reduce){.landing-page *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .lp-skip:not(:focus){width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;transform:none}.lp-skip:focus{width:auto;height:auto;clip-path:none}
+.landing-page .lp-stamp-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--lp-blue); font-size: 13px; font-weight: 650; white-space: nowrap; }
+.landing-page .lp-stamp-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) { .landing-page .lp-stamp-link { font-size: 12px; } .lp-nav-cta { white-space: nowrap; } }
